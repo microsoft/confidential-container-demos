@@ -5,7 +5,7 @@
 
 module github.com/microsoft/confidential-container-demos/kafka/producer
 
-go 1.24.5
+go 1.25.0
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.10.1
@@ -25,7 +25,7 @@ require (
 	golang.org/x/crypto v0.40.0 // indirect
 	golang.org/x/net v0.42.0 // indirect
 	golang.org/x/sys v0.34.0 // indirect
-	golang.org/x/text v0.27.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 replace github.com/microsoft/confidential-container-demos/kafka/util => ../util
